@@ -520,6 +520,7 @@ Computer Vision
 
 * [UF2](https://github.com/microsoft/uf2) - USB Flashing Format specification for flashing microcontrollers over MSC (Mass Storage Class; aka removable flash drive).
 * [SWupdate](https://github.com/sbabic/swupdate) - Software Update for Embedded Linux Devices to update system in field. SWUpdate supports local and OTA updates, multiple update strategies and it is designed with security in mind.
+* [OTA Firmware Updates for IoT Devices](https://indeema.com/blog/ota-firmware-updates) - Design guide for microcontroller updates: single-slot, A/B and factory-image flash layouts, MCUboot test and revert swaps, rollback triggers, signing keys and staged rollout.
 
 ### Touch Screen
 
