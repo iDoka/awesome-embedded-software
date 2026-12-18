@@ -142,6 +142,7 @@ Permanent URL to this list: https://github.com/iDoka/awesome-embedded-software
 ### Data Bases
 
 * [FlashDB](https://github.com/armink/FlashDB) - Ultra-lightweight database that supports key-value and time series data.
+* [DurableStore](https://github.com/nazeeh111/DurableStore) - Small inspectable Rust embedded byte store with durable writes and checksummed mid-batch crash recovery.
 * [PureDB](https://github.com/jedisct1/PureDB) - Portable and tiny set of libraries for creating and reading constant databases.
 * [UnQLite](https://github.com/symisc/unqlite) - Embedded NoSQL, Transactional Database Engine.
 * [Vedis](https://github.com/symisc/vedis) - Embedded Implementation of Redis (an embeddable datastore C library built with over 70 commands similar in concept to Redis but without the networking layer since Vedis run in the same process of the host application).
