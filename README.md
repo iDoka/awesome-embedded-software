@@ -79,6 +79,7 @@ Permanent URL to this list: https://github.com/iDoka/awesome-embedded-software
 
 ## Common
 
+* [Pigweed](https://pigweed.dev) - Collection of embedded-focused libraries and tools for building reliable, efficient firmware on microcontrollers.
 * [wiselib](https://github.com/ibr-alg/wiselib) - Generic algorithms library for heterogeneous, distributed, embedded systems.
 * [util.embedded](https://github.com/malachib/util.embedded) - Useful support code for embedded development.
 * [embxx](https://github.com/arobenko/embxx) - Embedded C++ Library.
