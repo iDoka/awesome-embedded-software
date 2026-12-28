@@ -520,6 +520,7 @@ Computer Vision
 
 * [UF2](https://github.com/microsoft/uf2) - USB Flashing Format specification for flashing microcontrollers over MSC (Mass Storage Class; aka removable flash drive).
 * [SWupdate](https://github.com/sbabic/swupdate) - Software Update for Embedded Linux Devices to update system in field. SWUpdate supports local and OTA updates, multiple update strategies and it is designed with security in mind.
+* [SimpleOTAClient](https://github.com/wassie-dev/simpleOTAClient-Arduino) - MIT-licensed Arduino client library for ESP32 devices that connects to SimpleOTA, a managed cloud OTA service. It verifies firmware signatures on the device and rolls back automatically if a new image does not confirm.
 
 ### Touch Screen
 
