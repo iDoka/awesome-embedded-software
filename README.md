@@ -317,6 +317,7 @@ Computer Vision
 * [tiny-AES-c](https://github.com/kokke/tiny-AES-c) - Small portable AES128/192/256 in C.
 * [µAES](https://github.com/polfosol/micro-AES) - Lightweight, highly flexible, portable and ANSI-C compatible implementation of the AES encryption and block cipher modes.
 * [CycloneCRYPTO](https://github.com/Oryx-Embedded/CycloneCRYPTO) - A cryptographic toolkit designed for use in embedded systems. It provides a comprehensive set of cryptographic primitives (hash functions, stream and block ciphers, public key cryptography) that can be used to add security features to your embedded application.
+* [bitcoin2050-shrincs](https://github.com/bitcoin-2050/shrincs) - Hash-based post-quantum signatures (SHRINCS, BIP 363) in C99, one header and one source file, no memory allocation.
 
 ### Elliptic Curve Cryptography
 
